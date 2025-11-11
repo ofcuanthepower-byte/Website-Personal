@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Magfur</title>
+  
+  <!-- Feather Icons -->
+   <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+  <script src="https://unpkg.com/feather-icons"></script>
+  
+  <!-- Style CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="container">
+  <button id="theme-toggle" aria-label="Ganti Tema">
+    <i data-feather="sun"></i>
+  </button>
+
+    <div class="profile">
+      <img src="img/profile.jpg" alt="Foto Profil" class="profile-img" />
+      <h1 class="name">Muhamad Magfur</h1>
+      <p class="bio">Hidup sederhana, tapi tujuan besar.
+Yuk kenalan lewat link di bawah ini 👇</p>
+    </div>
+
+    <div class="links">
+      <a href="https://www.instagram.com/ahmadmagfur1717/" class="link-item">
+        <i data-feather="instagram"></i>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61571723715877" class="link-item">
+        <i data-feather="facebook"></i>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.tiktok.com/@maspurrys22" class="link-item">
+        <i class="fab fa-tiktok"></i>
+        <span>Tiktok</span>
+      </a>
+      <a href="https://www.youtube.com/@magfurofficial1759" class="link-item">
+        <i data-feather="youtube"></i>
+        <span>YouTube</span>
+      </a>
+    </div>
+  </div>
+  <script>
+  feather.replace();
+
+  // === Script Toggle Tema ===
+  const toggle = document.getElementById("theme-toggle");
+  const body = document.body;
+
+  toggle.addEventListener("click", () => {
+    body.classList.toggle("light");
+    toggle.innerHTML = body.classList.contains("light")
+      ? '<i data-feather="moon"></i>'
+      : '<i data-feather="sun"></i>';
+    feather.replace();
+  });
+</script>
+
+  <script>
+    feather.replace();
+  </script>
+</body>
+</html>
